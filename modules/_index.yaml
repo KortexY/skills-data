@@ -3,7 +3,7 @@
 # l'ordre : _index.md, _index.yaml, _index.yml, _index.json.
 # Les clés sont anglaises (convention machine) ; la prose est française (la maison).
 catalog: modules
-repo: fabricetayou/skills-base-data
+repo: KortexBase/skills-data
 purpose: >
   Un module par besoin couvert : les capacités mobilisées, les
   fonctionnalités de la plateforme en jeu, les budgets par niveau de
