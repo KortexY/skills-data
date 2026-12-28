@@ -1,0 +1,10 @@
+# le dossier modules/pollinations — les dates du dossier
+# (les dossiers de plateforme portent les mêmes dates à leur _meta.yaml)
+plateforme: pollinations
+projet: skills
+updated: '2026-12-28'
+valid-until: '2027-01-28'
+modules:
+  - tandard
+catalogue: modules/_index.yaml
+terrain: platforms/pollinations/

@@ -33,7 +33,7 @@ platforms:
         qualité (meilleure, moyenne, basse).
       path: modules/pollinations/tandard.md
       chain: modules/notions/tandard.md
-      updated: '2026-11-05'
-      valid-until: '2026-12-05'
+      updated: '2026-12-28'
+      valid-until: '2027-01-28'
       status: active
       tag: le cahier des charges du système, traduit en couverture Pollinations et en budgets
