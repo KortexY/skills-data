@@ -10,7 +10,7 @@ purpose: >
   qualité. L'agent d'une plateforme consulte modules/<plateforme>/ ;
   le présent index est le point d'entrée unique — chaque plateforme y
   retrouve ses modules, les autres dossiers ne sont pas son affaire.
-generated: '2026-11-25'
+generated: '2026-12-28'
 count: 1
 schema:
   slug: identifiant du module (== nom de base du fichier, sans extension)
@@ -19,6 +19,7 @@ schema:
   path: chemin du fichier plateforme (modules/<plateforme>/<slug>.md)
   chain: chaîne de connaissances qui a produit le module
   updated: date de dernière mise à jour du fichier plateforme
+  valid-until: échéance de confiance du module — passée, la re-enquête rejoint la pile du pipeline
   status: active | retired
   tag: résumé mémorable, une ligne
 platforms:
@@ -33,5 +34,6 @@ platforms:
       path: modules/pollinations/tandard.md
       chain: modules/notions/tandard.md
       updated: '2026-11-05'
+      valid-until: '2026-12-05'
       status: active
       tag: le cahier des charges du système, traduit en couverture Pollinations et en budgets
