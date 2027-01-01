@@ -1,9 +1,9 @@
 ---
 source: study tandard v1 (zai-chat / instructions projet fabricetayou, 2026-11-05) — le dossier studies est abandonné le 2026-11-25
-version-source: 1
-as-of-source: 2026-11-05
-mis-à-jour: 2026-12-10
-révision: 2026-12-10 — les adresses du jour servies : le dépôt vit à l'organisation KortexY, l'agent vit dans son fabric à lui (la passe finale de la migration)
+source-version: 1
+source-as-of: 2026-11-05
+updated: 2026-12-10
+revision: "2026-12-10 — les adresses du jour servies : le dépôt vit à l'organisation KortexY, l'agent vit dans son fabric à lui (la passe finale de la migration)"
 ---
 
 # Standard des besoins à mettre en œuvre — cahier des charges

@@ -1,7 +1,7 @@
 ---
 source: modules/notions/tandard.md
-mis-à-jour: 2026-12-28
-révision: 2026-12-28 — la re-enquête du pipeline (échéance du 2026-12-05 passée) : les faits du jour servent, les tombés se consignent ; l'étude vive vit à platforms/pollinations/investigation.md
+updated: 2026-12-28
+revision: "2026-12-28 — la re-enquête du pipeline (échéance du 2026-12-05 passée) : les faits du jour servent, les tombés se consignent ; l'étude vive vit à platforms/pollinations/investigation.md"
 ---
 
 # Standard des besoins — couverture Pollinations et budget

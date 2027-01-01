@@ -1,9 +1,9 @@
 ---
 source: re-enquête du pipeline (tâche unique « Kortex — le pipeline », passage du 2026-12-28 16:00, heure de Douala)
-mis-à-jour: 2026-12-28
+updated: 2026-12-28
 valid-until: 2027-01-28
-méthode: lecture pure — catalogue public et docs officiels seuls ; zéro génération, zéro frais
-canal: la clé du CLI (auth status) et les sondes anonymes ; aucune génération n'a servi l'étude
+method: lecture pure — catalogue public et docs officiels seuls ; zéro génération, zéro frais
+channel: la clé du CLI (auth status) et les sondes anonymes ; aucune génération n'a servi l'étude
 ---
 
 # Investigation Pollinations — la re-enquête du terrain

@@ -1,9 +1,9 @@
 # le terrain de la plateforme pollinations — les dates du dossier
 # (la fraîcheur se date : l'instruct du pipeline, « La fraîcheur »)
-plateforme: pollinations
-projet: skills
+platform: pollinations
+project: skills
 updated: '2026-12-28'
 valid-until: '2027-01-28'
-dossier:
+files:
   - investigation.md
-source-du-mois: faute de mot du projet, le mois suffit (l'instruct du pipeline)
+deadline-source: faute de mot du projet, le mois suffit (l'instruct du pipeline)
