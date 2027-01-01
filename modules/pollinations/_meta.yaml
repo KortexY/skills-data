@@ -2,11 +2,9 @@
 # (les dossiers de plateforme portent les mêmes dates à leur _meta.yaml)
 plateforme: pollinations
 projet: skills
-updated: '2026-12-28'
+updated: '2027-01-01'
 valid-until: '2027-01-28'
 modules:
   - tandard
-  - devis-refonte-backend
-  - animation-python
 catalogue: modules/_index.yaml
 terrain: platforms/pollinations/

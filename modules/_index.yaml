@@ -10,8 +10,8 @@ purpose: >
   qualité. L'agent d'une plateforme consulte modules/<plateforme>/ ;
   le présent index est le point d'entrée unique — chaque plateforme y
   retrouve ses modules, les autres dossiers ne sont pas son affaire.
-generated: '2026-12-29'
-count: 3
+generated: '2027-01-01'
+count: 1
 schema:
   slug: identifiant du module (== nom de base du fichier, sans extension)
   name: titre complet du module
@@ -37,29 +37,3 @@ platforms:
       valid-until: '2027-01-28'
       status: active
       tag: le cahier des charges du système, traduit en couverture Pollinations et en budgets
-    - slug: devis-refonte-backend
-      name: Devis de refonte backend — couverture Pollinations et budget
-      covers: >
-        Le devis d'un travail technique (audit, refonte, migration,
-        développement backend) : la qualification aux huit axes, les
-        paliers par niveaux de qualité, les montants en Pollen aux
-        tarifs du jour du catalogue, les livrables types.
-      path: modules/pollinations/devis-refonte-backend.md
-      chain: modules/notions/devis-refonte-backend.md
-      updated: '2026-12-29'
-      valid-until: '2027-01-28'
-      status: active
-      tag: le travail technique se devance d'un devis — qualifié, chiffré aux tarifs du jour, remis en paliers
-    - slug: animation-python
-      name: Animation Python — couverture Pollinations et budget
-      covers: >
-        L'animation d'une séquence de caractères en Python aux outils
-        standards seuls : les trois ouvertures (console, turtle,
-        tkinter), les paramètres (vitesse, boucle, fenêtre), le script
-        livré exécutable tel quel.
-      path: modules/pollinations/animation-python.md
-      chain: modules/notions/animation-python.md
-      updated: '2026-12-29'
-      valid-until: '2027-01-28'
-      status: active
-      tag: la figure ASCII s'anime en Python stdlib — le script naît de la génération, l'exécution vit chez l'utilisateur
