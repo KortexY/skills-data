@@ -15,7 +15,7 @@ Le modèle de savoir ne se confond pas avec le modèle IA : celui-ci est
 la connaissance organisée — l'étude scrupuleuse d'un sujet, le
 fichier fini qui se suffit —, né du pipeline (la transformation, la
 notion, la modélisation) ; le modèle IA, lui, vit à sa plateforme — le
-compilé seul lui est destiné, comme à l'agent.
+compilé seul lui est destiné — à l'agent, comme au MCP également.
 
 ## 1. Les deux entrées — la capture et le direct
 
@@ -76,7 +76,7 @@ il naît au repo officiel de l'agent et du modèle IA —
 | 2. la transformation | le compte-rendu | `modules/processing/` |
 | 3. la notion | le questionnement | `modules/notions/<slug>.md` — toujours un seul fichier |
 | 4. la modélisation | le modèle de savoir | `modules/models/<slug>/` — la recherche et le modèle |
-| 5. l'adaptation | le compilé | `modules/compiled/<plateforme>/` au repo officiel de l'agent et du modèle IA |
+| 5. l'adaptation | le compilé | `modules/compiled/<plateforme>/` au repo officiel de l'agent, du modèle IA et du MCP |
 | 6. les adaptations propres | le prompt d'étage | `platforms/<plateforme>/pipeline-adapt.instruct.md` au fabric de chacun |
 
 Le dossier de plateforme (`direct/<plateforme>/`) est la face publiée
