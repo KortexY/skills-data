@@ -1,12 +1,6 @@
----
-source: modules/notions/tandard.md
-updated: 2026-12-28
-revision: "2026-12-28 — la re-enquête du pipeline (échéance du 2026-12-05 passée) : les faits du jour servent, les tombés se consignent ; l'étude vive vit à platforms/pollinations/investigation.md"
----
-
 # Standard des besoins — couverture Pollinations et budget
 
-Ce fichier suit l'organisation du cahier des charges `modules/notions/tandard.md` (exigences EF-1 à EF-5) : pour chaque exigence, la couverture Pollinations (modèles / endpoint / MCP concernés), puis un budget à trois niveaux reposant sur la qualité du travail et/ou le montant que l'utilisateur est prêt à payer.
+Ce fichier suit l'organisation du cahier des charges `direct/standard.md` (exigences EF-1 à EF-5) : pour chaque exigence, la couverture Pollinations (modèles / endpoint / MCP concernés), puis un budget à trois niveaux reposant sur la qualité du travail et/ou le montant que l'utilisateur est prêt à payer.
 
 ## 1. Ce qui a été vérifié (le 2026-12-28 — la re-enquête)
 
@@ -64,7 +58,7 @@ couverture. Les faits du jour :
 
 ### EF-1 — Base de connaissances modulaire
 
-Hors périmètre Pollinations : le dépôt GitHub public, le catalogue `modules/_index` et la chaîne publiée `notions → pollinations` (les besoins bruts vivent en captures au dépôt privé des entrées brutes) vivent sur GitHub (hébergement et versionnage). Pollinations n'est pas mobilisé pour cette exigence ; il intervient à partir de EF-2.
+Hors périmètre Pollinations : le dépôt GitHub public, le catalogue `direct/_index.yaml` et les entrées directes (`standard`, `pollinations` — les besoins bruts vivent en captures au dépôt privé des entrées brutes) vivent sur GitHub (hébergement et versionnage). Pollinations n'est pas mobilisé pour cette exigence ; il intervient à partir de EF-2.
 
 ### EF-2 — Agent applicatif
 

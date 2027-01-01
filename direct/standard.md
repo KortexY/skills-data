@@ -1,16 +1,8 @@
----
-source: study tandard v1 (zai-chat / instructions projet fabricetayou, 2026-11-05) — le dossier studies est abandonné le 2026-11-25
-source-version: 1
-source-as-of: 2026-11-05
-updated: 2026-12-10
-revision: "2026-12-10 — les adresses du jour servies : le dépôt vit à l'organisation KortexY, l'agent vit dans son fabric à lui (la passe finale de la migration)"
----
-
 # Standard des besoins à mettre en œuvre — cahier des charges
 
 ## Objet et contexte
 
-Ce cahier des charges est le **standard de référence** du projet — né du study tandard (v1, as-of 2026-11-05 ; le dossier studies est abandonné, l'original vit à l'histoire git du dépôt) : l'ensemble des besoins et règles à mettre en œuvre pour le système de base de connaissances modulaire hébergé dans le dépôt GitHub public `KortexY/skills-data` (branche `main`). Le système articule trois acteurs : une base de connaissances modulaire, des agents applicatifs en session utilisateur, et un agent de ronde planifié qui fait avancer la chaîne de connaissances. Toute évolution du système doit rester cohérente avec ce standard ; tout écart constaté est une lacune à combler.
+Ce cahier des charges est le **standard de référence** du projet — né du study standard (v1, as-of 2026-11-05 ; le dossier studies est abandonné, l'original vit à l'histoire git du dépôt) : l'ensemble des besoins et règles à mettre en œuvre pour le système de base de connaissances modulaire hébergé dans le dépôt GitHub public `KortexY/skills-data` (branche `main`). Le système articule trois acteurs : une base de connaissances modulaire, des agents applicatifs en session utilisateur, et un agent de ronde planifié qui fait avancer la chaîne de connaissances. Toute évolution du système doit rester cohérente avec ce standard ; tout écart constaté est une lacune à combler.
 
 **Révision du 2026-11-25 (décisions FT).** L'écriture directe des studies par les agents applicatifs cède la place au **régime captures** : un besoin non couvert se consigne en capture — un extrait privé de la conversation, un fichier par extrait — dans le dépôt privé des entrées brutes ; la capture ne bouge plus, la fusion relève du processing. Le dépôt de connaissances devient strictement lecture seule pour les agents applicatifs. La première chaîne (`studies → notions → pollinations`, tenue une fois par la ronde — en pause) s'achève : le dossier `modules/studies/` est abandonné, les besoins bruts vivent en captures, et le pipeline (`captures → processing → models → compiled`) en est la relève. À la structuration Kortex du pilote (2026-11-25), le WIKI du POC est absorbé par le suivi du pilote — la documentation de référence vit ici et au catalogue. Clauses révisées : EF-1.3, EF-1.5, EF-1.6, EF-2.3, EF-2.4, EF-2.5, EF-3.1, EF-3.3, EF-3.4, EF-4.2, EF-4.3, EF-4.4, EF-5.2, C-2, C-4, C-5, CR-1, CR-3, CR-4.
 
@@ -71,7 +63,7 @@ Ce cahier des charges est le **standard de référence** du projet — né du st
 
 ## Informations restant à préciser
 
-- Le contenu du catalogue `modules/_index` — né le 2026-11-25, il liste le module `tandard` ; il s'enrichira à mesure des modules.
+- Le contenu du catalogue `modules/_index` — né le 2026-11-25, il liste le module `standard` ; il s'enrichira à mesure des modules.
 - La grille de montants que les modules devront proposer aux utilisateurs (à définir module par module, en s'appuyant sur les frais réels de Pollinations).
 - Les noms exacts des « applications qui tournent » côté utilisateur, à reporter dans le frontmatter `source` des captures.
 - Le ou les Computer-MCP retenus (plusieurs produits existent ; le choix précis reste à arrêter côté Pollinations).

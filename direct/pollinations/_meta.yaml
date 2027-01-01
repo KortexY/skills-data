@@ -1,0 +1,10 @@
+# direct/pollinations — les dates du dossier de plateforme
+# (la fraîcheur se date : l'instruct du pipeline, « La fraîcheur »)
+platform: pollinations
+project: skills
+updated: '2027-01-01'
+valid-until: '2027-01-28'
+entries:
+  - standard
+catalog: direct/_index.yaml
+field: platforms/pollinations/

@@ -8,7 +8,7 @@ channel: la clé du CLI (auth status) et les sondes anonymes ; aucune générati
 
 # Investigation Pollinations — la re-enquête du terrain
 
-L'enquête précédente datait du 2026-11-05 (au module `tandard`) ;
+L'enquête précédente datait du 2026-11-05 (au module `standard`) ;
 l'échéance `valid-until` du 2026-12-05 étant passée, la re-enquête
 rejoignit la pile du passage — priorité haute. La présente étude
 réfute et complète les faits de novembre par les canaux gratuits du

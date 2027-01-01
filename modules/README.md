@@ -1,15 +1,15 @@
-# modules — la structure du dossier : l'exemple d'un modèle de savoir
+# modules — la structure du savoir : deux entrées, une chaîne
 
-Ce document consigne la structure du dossier `modules/` — l'exemple
-complet d'un modèle de savoir, de la capture au modèle. Il est la
-référence du dépôt pour la structure : ce qui vit où, sous quel nom,
-avec quelles clés ; toute évolution de la structure s'y consigne. La
-doctrine vit aux instructs du pipeline (kortex-pipeline.instruct.md et
-les instructs d'étage, par l'index du store) ; le standard de
-référence du système vit à `notions/tandard.md` ; le catalogue
-`_index.yaml` demeure le point d'entrée unique. Les clés des YAML
-sont anglaises — la convention machine ; la prose est française — la
-maison.
+Ce document consigne la structure du dossier `modules/` et de son
+adjacent `direct/` — l'exemple vivant d'un modèle de savoir, de
+l'entrée au modèle. Il est la référence du dépôt pour la structure :
+ce qui vit où, sous quel nom, avec quelles clés ; toute évolution de
+la structure s'y consigne. La doctrine vit aux instructs du pipeline
+(`kortex-pipeline.instruct.md` et les instructs d'étage, par l'index
+du store) ; le catalogue des entrées directes `direct/_index.yaml`
+est le point d'entrée unique du dépôt — le standard de référence du
+système vit à `direct/standard.md`. Les clés des YAML sont anglaises —
+la convention machine ; la prose est française — la maison.
 
 Le modèle de savoir ne se confond pas avec le modèle IA : celui-ci est
 la connaissance organisée — l'étude scrupuleuse d'un sujet, le
@@ -17,151 +17,133 @@ fichier fini qui se suffit —, né du pipeline (la transformation, la
 notion, la modélisation) ; le modèle IA, lui, vit à sa plateforme — le
 compilé seul lui est destiné, comme à l'agent.
 
-## 1. L'exemple — le modèle de savoir « devis-refonte-backend »
+## 1. Les deux entrées — la capture et le direct
 
-L'exemple suit un savoir réel : le devis d'une refonte backend, né
-d'une capture du 2026-12-06. La chaîne en six étages le sert ainsi
-(les produits de l'exemple naquirent au passage du 2026-12-29, puis
-s'effacèrent à la remise du 2027-01-01 — la matière fraîche attend le
-prochain passage ; le dossier vit aujourd'hui au strict minimum : le
-catalogue, le standard de référence, le terrain) :
+Le savoir entre de deux façons dans la chaîne :
+
+- **la capture** — la matière vive d'une conversation : l'agent de la
+  plateforme la consigne au dépôt privé des entrées brutes
+  (`skills/modules/captures/`) ; elle ne bouge plus, et la fusion se
+  consigne à l'index du dossier — `merged`
+  (`kortex-pipeline-investigation.instruct.md`).
+- **le direct** — le savoir qui ne passe pas par la capture : un
+  standard, un corpus, la couverture d'une plateforme — inséré à la
+  main par l'auteur, à `direct/`, à la racine du dépôt de données
+  (`kortex-pipeline-direct.instruct.md`).
+
+Les fichiers de `direct/` sont sans contenu type : aucun frontmatter à
+l'insertion. Au premier passage, le fichier prend ses propriétés — la
+création, la fraîcheur —, puis l'entrée passe par `processing` comme
+une capture : la fusion se consigne à l'index du dossier
+(`direct/_index.yaml` — `merged`). Quelle que soit la structure de
+l'entrée — fichier unique ou dossier —, la notion qui en résulte est
+TOUJOURS un seul fichier : `modules/notions/<slug>.md`.
+
+## 2. L'exemple — l'état réel du dépôt (2027-01-01)
 
 ```
-modules/
-├── _index.yaml                                ← le catalogue — le point d'entrée unique
-├── notions/
-│   ├── tandard.md                             ← le standard de référence (la première chaîne — le gouvernail du dépôt)
-│   └── devis-refonte-backend.md               ← la notion — le questionnement du sujet
-├── processing/
-│   └── 2026-12-06-refonte-backend.md          ← le compte-rendu — la capture interprétée, prête à l'étude
-├── models/
-│   └── devis-refonte-backend/
-│       ├── recherche.md                       ← l'étude — les pièces, les sources, les notes
-│       └── modele.md                          ← le modèle de savoir — la connaissance organisée, le fichier fini
-└── pollinations/                              ← le dossier de plateforme — l'agent y consulte ses modules
-    ├── _meta.yaml                             ← les dates du dossier de plateforme
-    ├── tandard.md                             ← le module standard — la couverture EF-1 à EF-5 et les budgets
-    └── devis-refonte-backend.md               ← le module plateforme — la couverture du besoin et les budgets
+direct/                                   ← le savoir inséré à la main — sans contenu type
+├── _index.yaml                           ← le catalogue des entrées directes — le point d'entrée unique (la fusion s'y consigne)
+├── standard.md                           ← le standard de référence — le cahier des charges (entrée : fichier unique)
+└── pollinations/                         ← le dossier de plateforme — la couverture EF-1 à EF-5 et les budgets (entrée : dossier)
+    ├── _meta.yaml                        ← les dates du dossier
+    └── standard.md                       ← le module standard
+
+modules/                                  ← les produits de la chaîne — le pipeline y écrit
+├── README.md                             ← le présent — la structure consignée
+├── processing/                           ← les comptes-rendus — captures et entrées directes interprétées (à naître au passage)
+├── notions/                              ← les notions — une entrée, un fichier (à naître au passage)
+└── models/<slug>/                        ← l'étude (recherche.md) et le modèle fini (modele.md) (à naître au passage)
 
 platforms/
-└── pollinations/                              ← le terrain — l'enquête de la plateforme (hors de modules/)
-    ├── _meta.yaml                             ← les dates du terrain
-    └── investigation.md                       ← l'étude vive — canaux, sondes, citations
+└── pollinations/                         ← le terrain — l'enquête de la plateforme
+    ├── _meta.yaml                        ← les dates du terrain
+    └── investigation.md                  ← l'étude vive — canaux, sondes, citations
 ```
 
 La capture, elle, ne vit pas ici : le dépôt des entrées brutes
-(privé) la garde — `skills/modules/captures/2026-12-06-refonte-backend.md`.
-Le compilé non plus : il naît au repo officiel de l'agent et du
-modèle IA — `modules/compiled/pollinations/` —, jamais au dépôt de
-données.
+(privé) la garde — `skills/modules/captures/`. Le compilé non plus :
+il naît au repo officiel de l'agent et du modèle IA —
+`modules/compiled/pollinations/` —, jamais au dépôt de données.
 
-## 2. Les six étages — où chaque produit vit
+## 3. Les étages — où chaque produit vit
 
 | L'étage | Le produit | L'adresse |
 |---|---|---|
 | 1. l'enquête | la capture | `skills/modules/captures/` au dépôt des entrées brutes (privé) |
 | 1. l'enquête | le terrain | `platforms/<plateforme>/` du dépôt de données |
+| 1. le direct | l'entrée directe | `direct/<entrée>` — fichier unique ou dossier |
 | 2. la transformation | le compte-rendu | `modules/processing/` |
-| 3. la notion | le questionnement | `modules/notions/` |
+| 3. la notion | le questionnement | `modules/notions/<slug>.md` — toujours un seul fichier |
 | 4. la modélisation | le modèle de savoir | `modules/models/<slug>/` — la recherche et le modèle |
 | 5. l'adaptation | le compilé | `modules/compiled/<plateforme>/` au repo officiel de l'agent et du modèle IA |
 | 6. les adaptations propres | le prompt d'étage | `platforms/<plateforme>/pipeline-adapt.instruct.md` au fabric de chacun |
 
-Le module plateforme (`modules/<plateforme>/<slug>.md`) est la face
-publiée de la chaîne (EF-1.3) : l'agent d'une plateforme y consulte
-ses modules — le catalogue l'y sert (EF-1.4, CR-4). Le sensible ne vit
-pas ici : en cas de doute, le produit naît au miroir `-unsafe`, mêmes
-chemins — le privé pour seul public.
+Le dossier de plateforme (`direct/<plateforme>/`) est la face publiée
+de la couverture (EF-1.3) : l'agent d'une plateforme y consulte son
+module — le catalogue `direct/_index.yaml` l'y sert (EF-1.4, CR-4).
+Le sensible ne vit pas ici : en cas de doute, le produit naît au
+miroir `-unsafe`, mêmes chemins — le privé pour seul public.
 
-## 3. Les schémas — les clés anglaises, la prose française
+## 4. Les schémas — les clés anglaises, la prose française
 
 Chaque produit porte son frontmatter ; les dossiers portent leurs
-dates à leur `_meta.yaml`. Les schémas ci-dessous sont la référence —
-un fichier vivant qui porte encore les clés françaises de la
-première chaîne se traduit au passage qui le reprend.
+dates à leur `_meta.yaml`. Les entrées directes font exception à la
+naissance : sans contenu type, elles prennent leurs propriétés au
+premier passage. Les schémas ci-dessous sont la référence.
 
-**La capture** — `skills/modules/captures/<date>-<slug>.md`, au dépôt
-des entrées brutes :
+**L'entrée directe** — `direct/<slug>.md` ; les propriétés que le
+premier passage lui donne (un dossier les porte à son `_meta.yaml`) :
 
 ```yaml
 ---
-source: pollinations        # la plateforme où la capture est née
-app: <id>                   # l'application qui tournait, si connue
-date: 2026-12-06            # le jour de la capture
+created: 2027-01-01           # le jour de l'insertion — la création
+updated: 2027-01-01           # la dernière étude
+valid-until: 2027-01-28       # l'échéance à laquelle l'entrée ne se fie plus
 ---
 ```
 
-**L'index des captures** — `_index.yaml` du dossier des captures ; la
-fusion s'y consigne, jamais à la capture — elle ne bouge pas :
+**L'index des entrées directes** — `direct/_index.yaml` ; la fusion
+s'y consigne, comme aux captures — l'entrée, fichier ou dossier, ne se
+distingue pas :
 
 ```yaml
-catalog: captures
+catalog: direct
 project: skills
 updated: '2027-01-01'
 entries:
-  - file: 2026-12-06-refonte-backend.md
-    date: '2026-12-06'
-    source: pollinations
+  - slug: standard
+    path: direct/standard.md
+    kind: file
     merged: false           # true dès que la transformation l'a servie
+  - slug: pollinations
+    path: direct/pollinations/
+    kind: folder
+    merged: false
 ```
 
-**Le compte-rendu** — `modules/processing/<date>-<slug>.md` :
+**Le compte-rendu d'une entrée directe** — `modules/processing/<slug>.md` ;
+il réfère son original comme celui d'une capture
+(`kortex-pipeline-processing.instruct.md`) :
 
 ```yaml
 ---
-source: skills/modules/captures/2026-12-06-refonte-backend.md   # la capture d'origine
-capture-date: 2026-12-06    # le jour de la capture
-updated: 2026-12-29         # le jour de la transformation
-destination: data           # data — le dépôt de données ; mirror — le miroir sensible -unsafe
+source: direct/standard.md     # l'entrée d'origine, au dépôt de données
+updated: 2027-01-01            # le jour de la transformation
+destination: data              # data — le dépôt de données ; mirror — le miroir sensible -unsafe
 ---
 ```
 
-**La notion** — `modules/notions/<slug>.md` :
-
-```yaml
----
-source:                     # les captures dont la notion naît
-  - skills/modules/captures/2026-12-06-refonte-backend.md
-analyses: modules/processing/2026-12-06-refonte-backend.md   # les analyses sources
-updated: 2026-12-29         # la dernière interrogation
-valid-until: 2027-01-28     # l'échéance à laquelle la notion ne se fie plus
----
-```
-
-**Le modèle de savoir** — `modules/models/<slug>/modele.md` (la
-recherche, `recherche.md`, est la matière du dossier — elle ne porte
-pas de frontmatter) :
-
-```yaml
----
-notion: modules/notions/devis-refonte-backend.md    # la notion qui gouverne le modèle
-analyses:                                          # les analyses sources
-  - modules/processing/2026-12-06-refonte-backend.md
-updated: 2026-12-29         # la dernière étude
-valid-until: 2027-01-28     # l'échéance à laquelle le modèle ne se fie plus
----
-```
-
-**Le module plateforme** — `modules/<plateforme>/<slug>.md` :
-
-```yaml
----
-source: modules/notions/devis-refonte-backend.md   # la notion couverte
-updated: 2026-12-29         # la dernière étude
-revision: 2026-12-29 — la brique naît de la capture (CR-1) ; les tarifs cités se relisent en direct au catalogue au moment du devis
----
-```
-
-**Le dossier de plateforme** — `modules/<plateforme>/_meta.yaml` :
+**Le dossier de plateforme** — `direct/<plateforme>/_meta.yaml` :
 
 ```yaml
 platform: pollinations          # la plateforme du dossier
 project: skills                 # le projet servi
 updated: '2027-01-01'           # la dernière enquête
 valid-until: '2027-01-28'       # l'échéance de confiance
-modules:                        # les modules du dossier
-  - tandard
-catalog: modules/_index.yaml    # le catalogue qui les sert
+entries:                        # les entrées du dossier
+  - standard
+catalog: direct/_index.yaml     # le catalogue qui les sert
 field: platforms/pollinations/  # le terrain de l'enquête
 ```
 
@@ -177,49 +159,27 @@ files:
 deadline-source: faute de mot du projet, le mois suffit (l'instruct du pipeline)
 ```
 
-**Le compilé** — `modules/compiled/<plateforme>/<slug>.md`, au repo
-officiel :
+Les autres produits — la capture, la notion, le modèle, le compilé —
+portent le frontmatter que leur étage prescrit à son instruct ; les
+clés anglaises, la prose française.
 
-```yaml
----
-model: modules/models/devis-refonte-backend/modele.md   # le modèle traduit
-platform: pollinations                                  # la plateforme de destination
-updated: 2026-12-29                                     # le jour de l'adaptation
----
-```
+## 5. Le nommage — la clause C-2
 
-**Le catalogue** — `modules/_index.yaml`, le point d'entrée (le
-schéma complet vit au fichier) :
+kebab-case ; le même slug de base tout au long de la chaîne (l'entrée
+directe, la notion, le dossier du modèle) ; suffixe distinctif en cas
+de collision ; sous-dossiers aplatis. La capture et le compte-rendu
+d'une capture portent la date en tête — `2026-12-06-refonte-backend.md` ;
+l'entrée directe porte son slug nu — `direct/standard.md` ; le dossier
+du modèle porte le slug nu — `modules/models/devis-refonte-backend/`.
 
-```yaml
-catalog: modules
-repo: KortexY/skills-data
-generated: '2027-01-01'
-count: 1
-platforms:
-  pollinations:
-    - slug: tandard
-      path: modules/pollinations/tandard.md
-      chain: modules/notions/tandard.md
-      # … name, covers, updated, valid-until, status, tag
-```
-
-## 4. Le nommage — la clause C-2
-
-kebab-case ; le même slug de base tout au long de la chaîne (la
-notion, le module plateforme, le dossier du modèle) ; suffixe
-distinctif en cas de collision ; sous-dossiers aplatis. La capture et
-le compte-rendu portent la date en tête —
-`2026-12-06-refonte-backend.md` ; le dossier du modèle porte le slug
-nu — `modules/models/devis-refonte-backend/`.
-
-## 5. La fraîcheur — updated et valid-until
+## 6. La fraîcheur — updated et valid-until
 
 Le savoir vivant se date : `updated` — la dernière étude ;
-`valid-until` — l'échéance à laquelle il ne se fie plus. La notion et
-le modèle portent les deux à leur frontmatter ; les dossiers de
-plateforme et le terrain les portent à leur `_meta.yaml` ; le
-catalogue les porte aussi. L'échéance se tranche à l'éclosion d'une
-enquête : le projet la fixe à son mémo ; faute de mot, le mois
-suffit. L'échéance passée, la re-enquête rejoint la pile du pipeline,
-priorité haute.
+`valid-until` — l'échéance à laquelle il ne se fie plus. L'entrée
+directe les reçoit à son premier passage ; les dossiers de plateforme
+et le terrain les portent à leur `_meta.yaml` ; la notion et le modèle
+les portent à leur frontmatter. L'échéance se tranche à l'éclosion
+d'une enquête : le projet la fixe à son mémo — un référentiel stable
+(un corpus de fiches) peut en porter une longue — ; faute de mot,
+le mois suffit. L'échéance passée, la re-enquête rejoint la pile du
+pipeline, priorité haute.
